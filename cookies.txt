@@ -1,0 +1,8 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+marketing4779.wixsite.com	TRUE	/	FALSE	1999999999	XSRF-TOKEN	1787284636|3IusH5f5_Gy8
+marketing4779.wixsite.com	TRUE	/	FALSE	1999999999	__cf_bm	P5jR_ZPPStfVt5u2dRHa_8o0SRWi0O1zfJ.GyUhCQcU-1787284636.6452317-1.0.1.1-TzTcXLvx7rWqYLOKqzKYPyYkBBLYx5iDtjKQ5SVE3Hn8GIIaU642d3VPIeZUu2zMVzRqFzHhAe9WivyjK8IZ4qJCEolGXKTZcZ6hmx2MkixVFXuvLUM5ytxtQL58FXf0
+marketing4779.wixsite.com	TRUE	/	FALSE	1999999999	ssr-caching	cache#desc=miss#varnish=miss#dc#desc=ireland-phy
+marketing4779.wixsite.com	TRUE	/	FALSE	1999999999	sec-fetch-unsupported	1
+marketing4779.wixsite.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+

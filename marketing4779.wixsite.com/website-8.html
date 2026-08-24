@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Servtech Weights & Measurements Laboratory | Dubai</title>
+
+    <style>
+        :root {
+            --orange: #e67338;
+            --yellow: #ffe473;
+            --dark: #242323;
+            --white: #ffffff;
+            --light: #f7f7f7;
+            --container: 1180px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--dark);
+            background: #fff;
+            line-height: 1.5;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: min(var(--container), calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+        /* =========================
+           HEADER
+        ========================== */
+
+        .site-header {
+            background: #fff;
+            border-bottom: 1px solid #eee;
+        }
+
+        .header-inner {
+            min-height: 145px;
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .logo {
+            width: 189px;
+            flex: 0 0 189px;
+        }
+
+        .logo img {
+            width: 189px;
+            height: 188px;
+            object-fit: contain;
+        }
+
+        .brand {
+            flex: 1;
+        }
+
+        .brand h1 {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 34px;
+            font-weight: 400;
+            line-height: 1.15;
+        }
+
+        .search-box {
+            width: 260px;
+        }
+
+        .search-box form {
+            display: flex;
+            height: 40px;
+            border: 1px solid #ddd;
+        }
+
+        .search-box input {
+            flex: 1;
+            min-width: 0;
+            border: 0;
+            padding: 0 12px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .search-box button {
+            width: 45px;
+            border: 0;
+            background: var(--orange);
+            color: #fff;
+            cursor: pointer;
+        }
+
+        /* =========================
+           NAVIGATION
+        ========================== */
+
+        .main-nav {
+            background: var(--orange);
+        }
+
+        .nav-list {
+            min-height: 52px;
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            list-style: none;
+        }
+
+        .nav-list a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 52px;
+            padding: 0 18px;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 600;
+            transition: background .2s ease, color .2s ease;
+        }
+
+        .nav-list a:hover,
+        .nav-list a.active {
+            background: rgba(0, 0, 0, .12);
+            color: var(--yellow);
+        }
+
+        /* =========================
+           SOCIAL BAR
+        ========================== */
+
+        .social-bar {
+            position: fixed;
+            z-index: 100;
+            right: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .social-bar a {
+            width: 39px;
+            height: 39px;
+            border-radius: 2px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0,0,0,.15);
+        }
+
+        .social-bar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* =========================
+           HERO
+        ========================== */
+
+        .hero {
+            position: relative;
+            min-height: 526px;
+            background:
+                linear-gradient(rgba(0,0,0,.12), rgba(0,0,0,.12)),
+                url("https://static.wixstatic.com/media/95504a_081e481a546a4831bf920306340625e6~mv2.png")
+                center center / cover no-repeat;
+        }
+
+        .hero-overlay {
+            min-height: 526px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: flex-end;
+            padding: 0 7% 45px;
+        }
+
+        .hero-button {
+            display: inline-block;
+            padding: 14px 25px;
+            border: 1px solid #fff;
+            color: #fff;
+            background: rgba(0,0,0,.15);
+            font-size: 14px;
+            letter-spacing: .08em;
+            transition: .2s ease;
+        }
+
+        .hero-button:hover {
+            background: #fff;
+            color: var(--dark);
+        }
+
+        /* =========================
+           SERVICE CARDS
+        ========================== */
+
+        .services {
+            background: var(--orange);
+            color: #fff;
+            padding: 60px 0 70px;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 14px;
+        }
+
+        .service-card {
+            text-align: center;
+            min-width: 0;
+        }
+
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 16px;
+            object-fit: cover;
+        }
+
+        .service-card h2 {
+            min-height: 58px;
+            font-size: 18px;
+            line-height: 1.2;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        .service-card p {
+            margin-top: 12px;
+            font-size: 13px;
+            line-height: 1.5;
+            color: rgba(255,255,255,.9);
+        }
+
+        .service-card .read-more {
+            display: inline-block;
+            margin-top: 14px;
+            color: var(--yellow);
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        /* =========================
+           INTRO / FEATURE CARDS
+        ========================== */
+
+        .intro {
+            padding: 70px 0;
+            background: #fff;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .intro-card {
+            padding: 30px 22px;
+            border: 1px solid #eee;
+            text-align: center;
+            min-height: 220px;
+        }
+
+        .intro-card h2 {
+            font-size: 22px;
+            font-weight: 400;
+            margin-bottom: 16px;
+            color: var(--orange);
+        }
+
+        .intro-card p {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        .intro-card .read-more {
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--orange);
+            font-weight: 600;
+        }
+
+        /* =========================
+           CALIBRATION SECTION
+        ========================== */
+
+        .calibration {
+            background: #242323;
+            padding: 75px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            color: #fff;
+            font-size: 34px;
+            font-weight: 400;
+        }
+
+        .section-heading .line {
+            width: 58px;
+            height: 3px;
+            margin: 14px auto 0;
+            background: var(--yellow);
+        }
+
+        .calibration-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 26px;
+        }
+
+        .calibration-card {
+            background: #fff;
+            display: grid;
+            grid-template-columns: 130px 1fr;
+            min-height: 245px;
+        }
+
+        .calibration-image {
+            background: #f1f1f1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+        }
+
+        .calibration-image img {
+            width: 122px;
+            height: 122px;
+            object-fit: cover;
+        }
+
+        .calibration-content {
+            padding: 28px 28px 25px;
+        }
+
+        .calibration-content h3 {
+            font-size: 22px;
+            font-weight: 400;
+            line-height: 1.2;
+            color: var(--orange);
+            margin-bottom: 15px;
+        }
+
+        .calibration-content p {
+            font-size: 14px;
+            line-height: 1.65;
+            color: #444;
+        }
+
+        /* =========================
+           FOOTER
+        ========================== */
+
+        .site-footer {
+            background: var(--orange);
+            color: #fff;
+            padding: 65px 0 75px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 220px 1.3fr 1fr 220px;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .footer-logo {
+            background: #fff;
+            padding: 20px;
+            width: 175px;
+        }
+
+        .footer-logo img {
+            width: 135px;
+            height: 135px;
+            object-fit: contain;
+            margin: auto;
+        }
+
+        .footer-column h3 {
+            font-size: 20px;
+            font-weight: 400;
+            margin-bottom: 13px;
+        }
+
+        .footer-line {
+            width: 58px;
+            height: 2px;
+            background: var(--yellow);
+            margin-bottom: 22px;
+        }
+
+        .footer-column p {
+            font-size: 15px;
+            line-height: 1.65;
+        }
+
+        .contact-list {
+            list-style: none;
+        }
+
+        .contact-list li {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
+
+        .contact-icon {
+            width: 22px;
+            flex: 0 0 22px;
+            text-align: center;
+            color: var(--yellow);
+            font-size: 18px;
+        }
+
+        .footer-menu {
+            list-style: none;
+        }
+
+        .footer-menu li {
+            margin-bottom: 10px;
+        }
+
+        .footer-menu a {
+            color: #fff;
+            font-size: 15px;
+            transition: color .2s ease;
+        }
+
+        .footer-menu a:hover {
+            color: var(--yellow);
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================== */
+
+        @media (max-width: 1050px) {
+            .service-grid {
+                grid-template-columns: repeat(3, 1fr);
+                row-gap: 35px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 180px 1fr 1fr;
+            }
+
+            .footer-grid > :last-child {
+                grid-column: 2 / 4;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .header-inner {
+                padding: 20px 0;
+                flex-wrap: wrap;
+                justify-content: center;
+                text-align: center;
+            }
+
+            .brand {
+                flex: 0 0 100%;
+                order: 2;
+            }
+
+            .logo {
+                order: 1;
+            }
+
+            .search-box {
+                order: 3;
+                width: min(100%, 350px);
+            }
+
+            .nav-list {
+                flex-wrap: wrap;
+                padding: 8px 0;
+            }
+
+            .nav-list a {
+                min-height: 40px;
+                padding: 0 12px;
+                font-size: 13px;
+            }
+
+            .social-bar {
+                right: 8px;
+            }
+
+            .intro-grid,
+            .calibration-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid > :last-child {
+                grid-column: auto;
+            }
+
+            .footer-logo {
+                margin: 0 auto;
+            }
+
+            .footer-column {
+                text-align: center;
+            }
+
+            .footer-line {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .contact-list li {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .container {
+                width: min(100% - 28px, var(--container));
+            }
+
+            .brand h1 {
+                font-size: 26px;
+            }
+
+            .hero,
+            .hero-overlay {
+                min-height: 360px;
+            }
+
+            .hero-overlay {
+                padding: 0 20px 25px;
+            }
+
+            .service-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .calibration-card {
+                grid-template-columns: 1fr;
+            }
+
+            .calibration-image {
+                min-height: 160px;
+            }
+
+            .social-bar {
+                position: absolute;
+                top: 170px;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+
+        <a href="index.html" class="logo">
+            <img
+                src="https://static.wixstatic.com/media/95504a_e4d953a9f35d421f914e821a469047be~mv2.png"
+                alt="Servtech WML Logo">
+        </a>
+
+        <div class="brand">
+            <h1>Servtech Weights And Measurements Laboratory</h1>
+        </div>
+
+        <div class="search-box">
+            <form action="search.html" method="get">
+                <input type="search" name="q" placeholder="Search..." aria-label="Search">
+                <button type="submit" aria-label="Search">&#128269;</button>
+            </form>
+        </div>
+
+    </div>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a class="active" href="index.html">HOME</a></li>
+                <li><a href="about-us.html">ABOUT US</a></li>
+                <li><a href="industries.html">INDUSTRIES</a></li>
+                <li><a href="projects.html">PROJECTS</a></li>
+                <li><a href="shop-instrumentation-division.html">SHOP</a></li>
+                <li><a href="https://www.energygate.ae/" target="_blank" rel="noopener">CAREER</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+
+<!-- SOCIAL MEDIA -->
+<div class="social-bar" aria-label="Social media">
+    <a href="https://www.facebook.com/profile.php?id=100083346738167" target="_blank" rel="noopener noreferrer">
+        <img src="https://static.wixstatic.com/media/e316f544f9094143b9eac01f1f19e697.png" alt="Facebook">
+    </a>
+
+    <a href="https://www.linkedin.com/company/90937817/admin/" target="_blank" rel="noopener noreferrer">
+        <img src="https://static.wixstatic.com/media/11062b_9e78da3320da497ab23ce28d738d388a~mv2.png" alt="LinkedIn">
+    </a>
+
+    <a href="https://www.instagram.com/servtech_wml/" target="_blank" rel="noopener noreferrer">
+        <img src="https://static.wixstatic.com/media/11062b_9b5a3b3607694630a7253c5fc4ff6476~mv2.png" alt="Instagram">
+    </a>
+
+    <a href="https://www.pinterest.com/sales_instrumentation/" target="_blank" rel="noopener noreferrer">
+        <img src="https://static.wixstatic.com/media/11062b_1060522099a64695818f60534f78775e~mv2.png" alt="Pinterest">
+    </a>
+</div>
+
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-overlay">
+            <a class="hero-button" href="http://supplymarts.com/" target="_blank" rel="noopener">
+                EXPLORE
+            </a>
+        </div>
+    </section>
+
+
+    <!-- MAIN SERVICES -->
+    <section class="services">
+        <div class="container">
+
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <img class="service-icon"
+                         src="https://static.wixstatic.com/media/95504a_fc07a8229f5e4b3a935bf1cb73d22a07~mv2.png"
+                         alt="Calibration">
+                    <h2>CALIBRATION</h2>
+                    <p>All Tests and Calibrations performed by Servtech Weight and Measurement Laboratory are done with instruments and references that are traceable to International Standards.</p>
+                    <a class="read-more" href="https://www.wml.ae/calibration">READ MORE</a>
+                </article>
+
+                <article class="service-card">
+                    <img class="service-icon"
+                         src="https://static.wixstatic.com/media/95504a_aaefcd9f8a8e46d9b272a63c271a85ad~mv2.png"
+                         alt="Repair Services">
+                    <h2>REPAIR SERVICES</h2>
+                    <p>Professional repair and service support for industrial instrumentation and measuring equipment.</p>
+                    <a class="read-more" href="https://www.wml.ae/repair-services">READ MORE</a>
+                </article>
+
+                <article class="service-card">
+                    <img class="service-icon"
+                         src="https://static.wixstatic.com/media/95504a_a66ebabda14443359f35d19070cb1a52~mv2.png"
+                         alt="Rental">
+                    <h2>RENTAL</h2>
+                    <p>Instrumentation and measuring equipment available for rental requirements.</p>
+                    <a class="read-more" href="https://www.wml.ae/rentals">READ MORE</a>
+                </article>
+
+                <article class="service-card">
+                    <img class="service-icon"
+                         src="https://static.wixstatic.com/media/95504a_5d64dea2632d4a3fbdbddb9b4eada5ec~mv2.png"
+                         alt="Installation">
+                    <h2>INSTALLATION</h2>
+                    <p>Instrumentation installation support for industrial applications and projects.</p>
+                    <a class="read-more" href="https://www.wml.ae/about-5">READ MORE</a>
+                </article>
+
+                <article class="service-card">
+                    <img class="service-icon"
+                         src="https://static.wixstatic.com/media/95504a_a2c72fbd5f414e049503e064a6603ab4~mv2.png"
+                         alt="Consultancy">
+                    <h2>CONSULTANCY</h2>
+                    <p>Technical consultancy for instrumentation, measurement and calibration requirements.</p>
+                    <a class="read-more" href="https://www.wml.ae/consultancy">READ MORE</a>
+                </article>
+
+                <article class="service-card">
+                    <img class="service-icon"
+                         src="https://static.wixstatic.com/media/95504a_8136e701e84d4f7bb74e800a064ef460~mv2.png"
+                         alt="Request for Quotation">
+                    <h2>REQUEST FOR QUOTATION</h2>
+                    <p>Request a quotation for calibration, repair, rental, installation and consultancy services.</p>
+                    <a class="read-more" href="https://www.wml.ae/request-for-quotation">READ MORE</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- INTRODUCTION CARDS -->
+    <section class="intro">
+        <div class="container">
+
+            <div class="intro-grid">
+
+                <article class="intro-card">
+                    <h2>Calibration And Maintenance</h2>
+                    <p>Are you interested in calibrating or repairing your measuring instruments in our calibration laboratory?</p>
+                    <a class="read-more" href="https://www.wml.ae/calibration">Read More</a>
+                </article>
+
+                <article class="intro-card">
+                    <h2>Master Equipment</h2>
+                    <p>Are you looking for Master Instruments for your own Laboratory?</p>
+                    <a class="read-more" href="https://www.wml.ae/shop-instrumentation-division">Read More</a>
+                </article>
+
+                <article class="intro-card">
+                    <h2>On-Site Calibration</h2>
+                    <p>Do you wish to witness Calibration being done in your present?</p>
+                    <a class="read-more" href="https://www.wml.ae/calibration">Read More</a>
+                </article>
+
+                <article class="intro-card">
+                    <h2>Education on Measurement</h2>
+                    <p>What is the difference between Calibration, Verification and Adjustment?</p>
+                    <a class="read-more" href="https://www.wml.ae/about-us">Read More</a>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CALIBRATION LABORATORY -->
+    <section class="calibration">
+        <div class="container">
+
+            <div class="section-heading">
+                <h2>Calibration Laboratory</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="calibration-grid">
+
+                <article class="calibration-card">
+                    <div class="calibration-image">
+                        <img src="https://static.wixstatic.com/media/95504a_cc903c33cbe24c2db29bc30a3679757a~mv2.png" alt="Pressure">
+                    </div>
+                    <div class="calibration-content">
+                        <h3>Calibration Laboratory For Pressure</h3>
+                        <p>
+                            For Measuring Pressure in our Calibration Laboratory, we can calibrate measuring Instruments in the range from -1 bar … +2600bar with an accuracies of 0.003 % … 1 % of reading, depending on the Pressure Device (UUT). We have Master Devices that can measure very low pressure at a high accuracy with good resolution and high accuracy device such as Dead Weight tester and special pressure controllers for high pressure measurement.
+                            We have separate master instrument to calibrate pneumatic and hydraulic pressure instrument that we can use onsite (plant, warehouse) and stationary master instrument (pneumatic and hydraulic) for our Laboratory only.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="calibration-card">
+                    <div class="calibration-image">
+                        <img src="https://static.wixstatic.com/media/95504a_e6c3a1a9cbba494b93727da119693bc5~mv2.png" alt="Temperature">
+                    </div>
+                    <div class="calibration-content">
+                        <h3>Calibration Laboratory For Temperature</h3>
+                        <p>
+                            For Measuring Temperature in Our Calibration Laboratory, we Calibrate Measuring Instruments in the range from -328 °C … +1,200 °C with accuracies of ±0.3°C to 1°C, depending on the Environmental Condition and Procedure. Our Calibration Laboratory is Equipped with Temperature Bath, dry block, different Standard Resistance Thermometers, Thermocouples, Thermo-Humidity Chamber, Temperature fixed reference points and different Temperature Master Instrument to Supply Temperature to Instrument on site (plant) without uninstalling or removal of these instruments.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="calibration-card">
+                    <div class="calibration-image">
+                        <img src="https://static.wixstatic.com/media/95504a_0a6a9adc4d3a4533b9ba0eb649db18ce~mv2.png" alt="Electrical Instruments">
+                    </div>
+                    <div class="calibration-content">
+                        <h3>Calibration Laboratory For Electrical Instruments</h3>
+                        <p>
+                            For Measuring Electrical Instrument in our Calibration Laboratory, we Calibrate Measuring Instrument in the range of AC Voltage from 1 mV - ±1020 V, AC Current from 0.01 µA - ±11.0 A, DC Current from 0 - ±11.0 A, DC Voltage from 0 to ±1020v &amp; 40Kv, Resistance Values from a short circuit to ±330 MΩ and Capacitance Values from 330 pF to 1100 µF. We have Fluke 5500A, Dual Display Multimer, Several Multimeters, Sourcing Meter for mA, Sound Chamber and Wind Tunnel.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="calibration-card">
+                    <div class="calibration-image">
+                        <img src="https://static.wixstatic.com/media/95504a_3a3ff63f59c048b79a4838e06ec5fb28~mv2.png" alt="Weights">
+                    </div>
+                    <div class="calibration-content">
+                        <h3>Calibration Laboratory For Weights</h3>
+                        <p>
+                            For Measuring Weights in Our Calibration Laboratory, we Calibrate Measuring Instrument in the range from 1mg to 1000kg with an accuracy of ±0.0005%.....±0.016%. We have set of class f1 weights and m2 weights. We also have a high precision weighing balance to check the accuracy of your various weights.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="calibration-card">
+                    <div class="calibration-image">
+                        <img src="https://static.wixstatic.com/media/95504a_4a9bfbfc177b4fc3be2b50ed946b99d8~mv2.png" alt="Dimension">
+                    </div>
+                    <div class="calibration-content">
+                        <h3>Calibration Laboratory For Dimension</h3>
+                        <p>
+                            For Measuring Dimension (Length) in Our Calibration Laboratory, we have different set of length block to give the actual output of the Measuring Equipment with a reference Standard Value.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="calibration-card">
+                    <div class="calibration-image">
+                        <img src="https://static.wixstatic.com/media/95504a_d55d433c366446eb8a3d3cc6bd472cae~mv2.png" alt="Force">
+                    </div>
+                    <div class="calibration-content">
+                        <h3>Calibration Laboratory For Force</h3>
+                        <p>
+                            For Measuring Force in Our Calibration Laboratory, we use Our Static Torque Meter to Calibrate Measuring Instrument from the range of 0Nm ..2000Nm with an accuracy of +/-1%.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="calibration-card">
+                    <div class="calibration-image">
+                        <img src="https://static.wixstatic.com/media/95504a_b63e3f8e8a8743b4a3d46446fce99693~mv2.png" alt="Analyser">
+                    </div>
+                    <div class="calibration-content">
+                        <h3>Calibration Laboratory For Analyser</h3>
+                        <p>
+                            For Measuring Analyser in Our Calibration Laboratory, we have available different prepared Standard Solution and Master Meter to Calibrate Measuring Instrument from various ranges and various outputs depending on the desire of the Manufacturer, process Plant or Consumer.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="calibration-card">
+                    <div class="calibration-image">
+                        <img src="https://static.wixstatic.com/media/95504a_f2cebbd4ee4245eb9968e57145d3b2ed~mv2.png" alt="Level">
+                    </div>
+                    <div class="calibration-content">
+                        <h3>Calibration Laboratory For Level</h3>
+                        <p>
+                            For Measuring Level Instruments in Our Calibration Laboratory, we have available different High-Accuracy References (Masters) to measure different ranges of level Indicators, Level Transmitter and Level Switches.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container footer-grid">
+
+        <div>
+            <div class="footer-logo">
+                <img
+                    src="https://static.wixstatic.com/media/95504a_e4d953a9f35d421f914e821a469047be~mv2.png"
+                    alt="WML Logo">
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h3>ABOUT US</h3>
+            <div class="footer-line"></div>
+
+            <p>
+                Servtech Weights And Measurements Laboratory is a specialized firm
+                which was established in 1991 and it's involved in Industrial
+                Instrumentation Activities (Products and Services) such as Pressure,
+                Temperature, Weights, Electrical, Environmental, Flow, Force,
+                Dimension, Gas, Liquid Analysis and Level.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h3>CONTACT US</h3>
+            <div class="footer-line"></div>
+
+            <ul class="contact-list">
+                <li>
+                    <span class="contact-icon">&#9906;</span>
+                    <span>247-106 Al Qusais Industrial Area 4, Dubai, UAE.</span>
+                </li>
+                <li>
+                    <span class="contact-icon">&#9742;</span>
+                    <span>042724034</span>
+                </li>
+                <li>
+                    <span class="contact-icon">&#9993;</span>
+                    <span>info@wml.ae</span>
+                </li>
+                <li>
+                    <span class="contact-icon">&#9744;</span>
+                    <span>PO Box 60963</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>MENU</h3>
+            <div class="footer-line"></div>
+
+            <ul class="footer-menu">
+                <li><a href="https://www.wml.ae/calibration">CALIBRATION</a></li>
+                <li><a href="https://www.wml.ae/repair-services">REPAIR SERVICES</a></li>
+                <li><a href="https://www.wml.ae/rentals">RENTAL</a></li>
+                <li><a href="https://www.wml.ae/about-5">INSTALLATION</a></li>
+                <li><a href="https://www.wml.ae/consultancy">CONSULTANCY</a></li>
+                <li><a href="https://www.wml.ae/request-for-quotation">REQUEST FOR QUOTATION</a></li>
+            </ul>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>

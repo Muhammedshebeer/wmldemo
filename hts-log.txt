@@ -1,0 +1,34 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 21 Aug 2026 07:57:16 at https://marketing4779.wixsite.com/website-8 +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qiC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://marketing4779.wixsite.com/website-8 -O1 "C:\My Web Sites\wml" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+07:57:16	Warning: 	Cache: damaged cache, trying to repair
+07:57:16	Warning: 	Cache: 0 bytes successfully recovered in 0 entries
+07:57:16	Warning: 	Cache: error trying to open the cache
+07:57:57	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/ (from https://marketing4779.wixsite.com/website-8)
+07:57:57	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/O,location.href (from https://marketing4779.wixsite.com/website-8)
+07:57:57	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/e (from https://marketing4779.wixsite.com/website-8)
+07:57:57	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/t (from https://marketing4779.wixsite.com/website-8)
+07:57:57	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/a,location.href (from https://marketing4779.wixsite.com/website-8)
+07:59:06	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/${s.uri} (from https://marketing4779.wixsite.com/website-8)
+07:59:06	Error: 	"Forbidden" (403) at link https://marketing4779.wixsite.com/window.location.href (from https://marketing4779.wixsite.com/website-8)
+07:59:06	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/api/ (from https://marketing4779.wixsite.com/website-8)
+07:59:06	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/envelope/ (from https://marketing4779.wixsite.com/website-8)
+07:59:06	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/sitemap.xml (from https://marketing4779.wixsite.com/website-8)
+07:59:06	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/feed.xml (from https://marketing4779.wixsite.com/website-8)
+07:59:06	Error: 	"Bad Request" (400) at link https://marketing4779.wixsite.com/website-8/O,location.href (from https://marketing4779.wixsite.com/website-8/about-us)
+07:59:06	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/website-8/e (from https://marketing4779.wixsite.com/website-8/about-us)
+07:59:06	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/website-8/t (from https://marketing4779.wixsite.com/website-8/about-us)
+07:59:06	Error: 	"Bad Request" (400) at link https://marketing4779.wixsite.com/website-8/a,location.href (from https://marketing4779.wixsite.com/website-8/about-us)
+07:59:06	Error: 	"Bad Request" (400) at link https://marketing4779.wixsite.com/website-8/${s.uri} (from https://marketing4779.wixsite.com/website-8/about-us)
+07:59:06	Error: 	"Forbidden" (403) at link https://marketing4779.wixsite.com/website-8/window.location.href (from https://marketing4779.wixsite.com/website-8/about-us)
+07:59:06	Error: 	"Bad Request" (400) at link https://marketing4779.wixsite.com/website-8/robots.txt (from https://marketing4779.wixsite.com/website-8/about-us)
+07:59:06	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/website-8/feed.xml (from https://marketing4779.wixsite.com/website-8/about-us)
+07:59:15	Error: 	"Not Found" (404) at link https://marketing4779.wixsite.com/website-8/media/emptystate.85a4add5.svg (from https://marketing4779.wixsite.com/website-8/shop-instrumentation-division)
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 minutes 5 seconds : 167 links scanned, 146 files written (30831851 bytes overall) [11831615 bytes received at 94652 bytes/sec], 26525456 bytes transferred using HTTP compression in 68 files, ratio 23%, 8.7 requests per connection
+(20 errors, 3 warnings, 0 messages)
