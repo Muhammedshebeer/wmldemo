@@ -75,3 +75,20 @@ footer{padding:70px 24px 0;background:#142536}.footer-grid{width:min(var(--max),
 @media(max-width:430px){.product-grid{grid-template-columns:1fr}.product-image{height:245px}}
 @media(max-width:460px){.header-main{width:calc(100% - 24px)}.brand img{width:56px;height:56px}.brand span{max-width:185px;font-size:11px}.menu-toggle{font-size:0}.menu-toggle:after{content:'Menu';font-size:12px}.service-strip{width:calc(100% - 24px)}.home-intros,.lab-bands{width:calc(100% - 24px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+
+/* Preserve the complete equipment image and avoid enlarging archived thumbnails. */
+.lab-image,.calibration-card-image{display:flex;align-items:center;justify-content:center}
+.lab-image img,.calibration-card-image img,.gallery img{width:auto;height:auto;object-fit:contain}
+.lab-band:hover .lab-image img,.calibration-card:hover img,.product-card:hover .product-image img{transform:none}
+.product-image:empty{display:none}
+.prose{width:100%;min-width:0;text-align:left}
+.service-strip span img{width:44px;height:44px;object-fit:contain;margin:auto}
+.hero-carousel{height:clamp(500px,38vw,640px);background:#cfd5d9}
+.hero-slide{background-repeat:no-repeat;background-size:cover;background-position:center center}
+.hero-slide:after{background:linear-gradient(90deg,rgba(13,26,37,.08) 0%,rgba(13,26,37,.14) 48%,rgba(13,26,37,.46) 100%)}
+.hero-message{top:50%;transform:translateY(-50%);background:rgba(18,31,42,.82)}
+.hero-message h1,.hero-message h2{margin:0 0 6px;color:#fff;font-size:1.12em;line-height:1.25}
+.service-strip{margin-top:-46px}
+.breadcrumbs{width:min(var(--max),calc(100% - 48px));margin:18px auto;color:#5d6c78;font-size:13px}.breadcrumbs ol{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}.breadcrumbs li+li:before{content:'/';margin-right:8px;color:#9aa6af}.breadcrumbs a{color:var(--orange-dark);font-weight:700}.breadcrumbs a:hover{text-decoration:underline}
+@media(max-width:980px){.hero-carousel{height:520px}.hero-slide{background-position:center center}}
+@media(max-width:700px){.hero-carousel{height:520px}.hero-slide{background-position:center center}.hero-slide:after{background:linear-gradient(180deg,rgba(13,26,37,.48) 0%,rgba(13,26,37,.08) 58%,rgba(13,26,37,.18) 100%)}.hero-message{top:28px;transform:none}.service-strip{margin-top:-24px}}
