@@ -1,0 +1,18 @@
+{
+  "generator": "Built-in image generation",
+  "purpose": "Illustrative concept artwork, not photographs of WML facilities.",
+  "assets": [
+    {
+      "file": "wml_static/assets/images/future/precision-lab.webp",
+      "prompt": "Generate a premium cinematic photorealistic wide website editorial image, 1536x1024 landscape. Subject: futuristic but plausible industrial metrology laboratory: a precision stainless steel digital height gauge measuring a finely machined cylindrical part on a dark granite surface plate, pressure calibrator and reference gauge softly out of focus behind. Close low three-quarter camera angle, instrument toward right two-thirds, generous dark navy negative space left. Deep navy, steel silver, WML royal blue rim lighting, subtle blue optical measurement lines as artistic visualization only, realistic reflections and tactile machined detail. Sophisticated industrial technology campaign, restrained rather than science fiction, clean uncluttered composition. No text, numbers, readable displays, logos, people, watermarks, spacecraft or weapons. Illustrative concept asset, not a documentary image of an actual company facility."
+    },
+    {
+      "file": "wml_static/assets/images/future/instrument-systems.webp",
+      "prompt": "Generate a premium cinematic photorealistic wide industrial technology website image, 1536x1024 landscape. Sculptural arrangement of precision industrial measuring instruments: stainless steel pressure transmitter with flanged fitting, large analogue reference pressure gauge, compact blue digital process calibrator, and a metallic flow meter. Instruments occupy right two-thirds on a dark navy studio workbench, generous dark negative space left for website copy. Dramatic royal-blue side light, fine white highlights, extremely realistic machined metal, subtle atmospheric depth, technical contemporary luxury aesthetic. Plausible engineering equipment, no fantastical holographic UI. No text, logos, watermarks, readable display numbers, rockets, weapons, or people. This is illustrative AI concept imagery for an instrument supply and calibration company."
+    },
+    {
+      "file": "wml_static/assets/images/future/industrial-network.webp",
+      "prompt": "Generate a premium cinematic photorealistic wide editorial website image, 1536x1024 landscape. Aerial panoramic view of a modern industrial complex near Dubai at blue hour: orderly processing pipework, steel manufacturing buildings, water treatment basins and a distant calm urban horizon, infrastructure believable and clean. Composition spans edge to edge with darker navy negative space toward left, deep navy and royal blue WML brand palette, silver structures highlighted by cool white work lights. Subtle thin luminous blue lines tracing connections between instrument sensors as conceptual overlay, tasteful and restrained, no labels. High-end industrial engineering campaign, atmospheric but crisp, no people, no text, no logos, no watermarks, no rockets or weapons. Clearly conceptual visualization rather than any identifiable real facility."
+    }
+  ]
+}

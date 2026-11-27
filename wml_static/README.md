@@ -1,7 +1,10 @@
-# WML static website
+﻿# WML static website
 
-Open `index.html` directly or serve this directory with any static web server. No Wix runtime, account, database, or build step is required.
+Serve the contents of this directory at the production document root. The site runs as static HTML, CSS and vanilla JavaScript. Canonical links and the sitemap use https://www.wml.ae/.
 
-For manual deployment, upload the contents of this directory to the production document root, including assets, robots.txt and sitemap.xml. Do not upload the repository-root redirect or archived source directories. Canonical URLs currently use https://www.wml.ae; confirm that origin before deploying.
+From the repository root, build and verify with:
 
-See ../QUALITY_REVIEW.md for corrections, verification and outstanding approved assets.
+```text
+```
+
+The shared templates and corporate copy live in `tools/corporate-pages.js` and `tools/corporate-content.js`. Edit `tools/site-baseline.css` and `tools/site.js` for shared styling and browser behavior. The build writes the deployable files to `wml_static`. Edit source files before regenerating. See [launch handoff](../WML_LAUNCH_HANDOFF.md) for source references and open approvals.

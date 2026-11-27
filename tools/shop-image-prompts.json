@@ -1,0 +1,23 @@
+{
+  "mode": "Built-in image_gen",
+  "purpose": "Illustrative category images; not photographs of specific stocked product models",
+  "assets": [
+    {
+      "path": "wml_static/assets/images/shop/humidity-instruments.png",
+      "prompt": "Use case: product-mockup. Create one square catalogue category image for an industrial instrumentation shop: a realistic generic handheld digital humidity and temperature meter with a separate wired cylindrical humidity probe neatly arranged beside it, white isolated studio background, centered complete product with generous margin, dark gray instrument body, subtle soft shadow, no brand name, no logos, no watermark, no decorative border or captions, no invented certification marks. This is an illustrative category image, not a specific product model. Save the output for use in the local website project."
+    },
+    {
+      "path": "wml_static/assets/images/shop/ndt-testing.png",
+      "prompt": "Use case: product-mockup. One square catalogue image for an industrial instruments shop. Realistic generic portable ultrasonic thickness gauge for nondestructive testing, dark gray handheld unit with simple small digital display, attached cable and compact metal ultrasonic probe positioned beside it. Complete objects centered with generous margins on pure white isolated studio background and soft shadow. No logos, no brand, no watermark, no captions, no border, no certification marks. Illustrative category equipment, not a specific model."
+    },
+    {
+      "path": "wml_static/assets/images/shop/control-valve.png",
+      "prompt": "Use case: product-mockup. One square catalogue image for an industrial instruments shop. Realistic generic industrial pneumatic globe control valve, steel globe valve body with two flanged horizontal process connections, upright yoke, round blue pneumatic diaphragm actuator on top, small positioner mounted at the side. Single complete valve, three-quarter front view, centered with generous margins, white isolated studio background, soft shadow. No logos, no brand names, no text, no watermark or border, no certification marks. Illustrative category image, not a specific model."
+    }
+  ],
+  "restored": {
+    "category": "Environmental Meters",
+    "path": "wml_static/assets/images/95504a_35a6f187e4a342f5a528e3d65d349834.png",
+    "source": "Existing original website asset"
+  }
+}
